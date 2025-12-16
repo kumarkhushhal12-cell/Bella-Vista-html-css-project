@@ -266,9 +266,6 @@ body {
 
 /* Responsive */
 @media (max-width: 768px) {
-    body {
-        padding: 140px;
-    }
     .contact-container {
         flex-direction: column;
     }
@@ -423,4 +420,5 @@ body {
     padding-top: 2rem;
     border-top: 1px solid #34495e;
     color: #bdc3c7;
+
 }
